@@ -1,0 +1,12 @@
+streamlit
+numpy
+pandas
+matplotlib
+plotly
+folium
+streamlit-folium
+streamlit-javascript
+pydeck
+opensimplex
+scipy
+geopy
